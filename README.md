@@ -32,20 +32,20 @@
 ## 技术栈 · Stack
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Rust-2A2431?style=flat-square&logo=rust&logoColor=FFB3B3"><img src="https://img.shields.io/badge/Rust-B4556A?style=flat-square&logo=rust&logoColor=FFFFFF" alt="Rust"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/TypeScript-2A2431?style=flat-square&logo=typescript&logoColor=FFB3B3"><img src="https://img.shields.io/badge/TypeScript-B4556A?style=flat-square&logo=typescript&logoColor=FFFFFF" alt="TypeScript"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/JavaScript-2A2431?style=flat-square&logo=javascript&logoColor=FFB3B3"><img src="https://img.shields.io/badge/JavaScript-B4556A?style=flat-square&logo=javascript&logoColor=FFFFFF" alt="JavaScript"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Python-2A2431?style=flat-square&logo=python&logoColor=FFB3B3"><img src="https://img.shields.io/badge/Python-B4556A?style=flat-square&logo=python&logoColor=FFFFFF" alt="Python"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/PHP-2A2431?style=flat-square&logo=php&logoColor=FFB3B3"><img src="https://img.shields.io/badge/PHP-B4556A?style=flat-square&logo=php&logoColor=FFFFFF" alt="PHP"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Shell-2A2431?style=flat-square&logo=gnubash&logoColor=FFB3B3"><img src="https://img.shields.io/badge/Shell-B4556A?style=flat-square&logo=gnubash&logoColor=FFFFFF" alt="Shell"></picture>
+  <img src="https://img.shields.io/badge/Rust-CE422B?style=flat-square&logo=rust&logoColor=FFFFFF" alt="Rust">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=FFFFFF" alt="TypeScript">
+  <img src="https://img.shields.io/badge/JavaScript-A88A00?style=flat-square&logo=javascript&logoColor=FFFFFF" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFFFFF" alt="Python">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=FFFFFF" alt="PHP">
+  <img src="https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=FFFFFF" alt="Shell">
 </p>
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/OpenWrt-2A2431?style=flat-square&logo=openwrt&logoColor=FFB3B3"><img src="https://img.shields.io/badge/OpenWrt-B4556A?style=flat-square&logo=openwrt&logoColor=FFFFFF" alt="OpenWrt"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Linux-2A2431?style=flat-square&logo=linux&logoColor=FFB3B3"><img src="https://img.shields.io/badge/Linux-B4556A?style=flat-square&logo=linux&logoColor=FFFFFF" alt="Linux"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Nginx-2A2431?style=flat-square&logo=nginx&logoColor=FFB3B3"><img src="https://img.shields.io/badge/Nginx-B4556A?style=flat-square&logo=nginx&logoColor=FFFFFF" alt="Nginx"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Docker-2A2431?style=flat-square&logo=docker&logoColor=FFB3B3"><img src="https://img.shields.io/badge/Docker-B4556A?style=flat-square&logo=docker&logoColor=FFFFFF" alt="Docker"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Git-2A2431?style=flat-square&logo=git&logoColor=FFB3B3"><img src="https://img.shields.io/badge/Git-B4556A?style=flat-square&logo=git&logoColor=FFFFFF" alt="Git"></picture>
+  <img src="https://img.shields.io/badge/OpenWrt-0088CC?style=flat-square&logo=openwrt&logoColor=FFFFFF" alt="OpenWrt">
+  <img src="https://img.shields.io/badge/Linux-9A7400?style=flat-square&logo=linux&logoColor=FFFFFF" alt="Linux">
+  <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=FFFFFF" alt="Nginx">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=FFFFFF" alt="Docker">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=FFFFFF" alt="Git">
 </p>
 
 关注方向：LuCI 插件 · Xray 工具链 · 自托管服务 · 本地优先 AI
