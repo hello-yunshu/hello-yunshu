@@ -1,24 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" fill="none" role="img" aria-label="云云朮 · hello-yunshu">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="340" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#0A0E14"/>
-      <stop offset="0.55" stop-color="#0C131C"/>
-      <stop offset="1" stop-color="#0A0E14"/>
+      <stop offset="0" stop-color="#100D14"/>
+      <stop offset="0.55" stop-color="#15111B"/>
+      <stop offset="1" stop-color="#100D14"/>
     </linearGradient>
     <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1030 30) rotate(90) scale(380)">
-      <stop stop-color="#1E5C52" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#0A0E14" stop-opacity="0"/>
+      <stop stop-color="#8A5460" stop-opacity="0.42"/>
+      <stop offset="0.45" stop-color="#5B3F63" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#100D14" stop-opacity="0"/>
     </radialGradient>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.035"/>
     </pattern>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#7FE3CF"/>
-      <stop offset="1" stop-color="#5FB8D8"/>
+      <stop offset="0" stop-color="#FFB3B3"/>
+      <stop offset="1" stop-color="#C7A8E8"/>
     </linearGradient>
     <radialGradient id="node" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(906 196) scale(26)">
-      <stop stop-color="#7FE3CF" stop-opacity="0.35"/>
-      <stop offset="1" stop-color="#7FE3CF" stop-opacity="0"/>
+      <stop stop-color="#FFB3B3" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#FFB3B3" stop-opacity="0"/>
     </radialGradient>
   </defs>
 
@@ -37,35 +38,35 @@
     <path d="M1032 226 L940 300" stroke-dasharray="3 6"/>
   </g>
 
-  <g fill="#7FE3CF">
-    <circle cx="820" cy="92" r="4" fill-opacity="0.85"/>
-    <circle cx="936" cy="62" r="3" fill-opacity="0.7"/>
-    <circle cx="1040" cy="118" r="5" fill-opacity="0.9"/>
-    <circle cx="1160" cy="74" r="3" fill-opacity="0.6"/>
-    <circle cx="790" cy="188" r="3" fill-opacity="0.6"/>
-    <circle cx="1032" cy="226" r="4" fill-opacity="0.8"/>
-    <circle cx="1152" cy="178" r="5" fill-opacity="0.85"/>
-    <circle cx="866" cy="284" r="3" fill-opacity="0.5"/>
-    <circle cx="1104" cy="296" r="3" fill-opacity="0.5"/>
-    <circle cx="940" cy="300" r="2.5" fill-opacity="0.4"/>
+  <g>
+    <circle cx="820" cy="92" r="4" fill="#FFB3B3" fill-opacity="0.85"/>
+    <circle cx="936" cy="62" r="3" fill="#C7A8E8" fill-opacity="0.7"/>
+    <circle cx="1040" cy="118" r="5" fill="#FFB3B3" fill-opacity="0.9"/>
+    <circle cx="1160" cy="74" r="3" fill="#C7A8E8" fill-opacity="0.6"/>
+    <circle cx="790" cy="188" r="3" fill="#FFB3B3" fill-opacity="0.6"/>
+    <circle cx="1032" cy="226" r="4" fill="#C7A8E8" fill-opacity="0.8"/>
+    <circle cx="1152" cy="178" r="5" fill="#FFB3B3" fill-opacity="0.85"/>
+    <circle cx="866" cy="284" r="3" fill="#FFB3B3" fill-opacity="0.5"/>
+    <circle cx="1104" cy="296" r="3" fill="#C7A8E8" fill-opacity="0.5"/>
+    <circle cx="940" cy="300" r="2.5" fill="#FFB3B3" fill-opacity="0.4"/>
   </g>
 
   <circle cx="906" cy="196" r="26" fill="url(#node)"/>
-  <circle cx="906" cy="196" r="18" stroke="#7FE3CF" stroke-opacity="0.28" stroke-dasharray="2 5"/>
-  <circle cx="906" cy="196" r="7.5" fill="#7FE3CF" fill-opacity="0.95"/>
-  <circle cx="1040" cy="118" r="22" stroke="#7FE3CF" stroke-opacity="0.14"/>
+  <circle cx="906" cy="196" r="18" stroke="#FFB3B3" stroke-opacity="0.28" stroke-dasharray="2 5"/>
+  <circle cx="906" cy="196" r="7.5" fill="#FFB3B3" fill-opacity="0.95"/>
+  <circle cx="1040" cy="118" r="22" stroke="#FFB3B3" stroke-opacity="0.14"/>
 
-  <text x="72" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="5" fill="#7FE3CF" fill-opacity="0.9">HELLO-YUNSHU</text>
+  <text x="72" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="5" fill="#FFB3B3" fill-opacity="0.9">HELLO-YUNSHU</text>
   <rect x="72" y="102" width="30" height="2" rx="1" fill="url(#accent)" fill-opacity="0.9"/>
 
-  <text x="72" y="172" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,'Segoe UI',sans-serif" font-size="52" font-weight="600" letter-spacing="2" fill="#F3F7FA">云云朮</text>
-  <text x="72" y="206" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,'Segoe UI',sans-serif" font-size="17" letter-spacing="0.3" fill="#8FA3B8">OpenWrt · LuCI · 自托管网络工具 · 本地优先的智能运行时</text>
+  <text x="72" y="172" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,'Segoe UI',sans-serif" font-size="52" font-weight="600" letter-spacing="2" fill="#F4F0F7">云云朮</text>
+  <text x="72" y="206" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,'Segoe UI',sans-serif" font-size="17" letter-spacing="0.3" fill="#B4A9BD">OpenWrt · LuCI · 自托管网络工具 · 本地优先的智能运行时</text>
 
   <rect x="72" y="228" width="302" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.04"/>
   <rect x="72.5" y="228.5" width="301" height="29" rx="14.5" stroke="#FFFFFF" stroke-opacity="0.09"/>
-  <circle cx="91" cy="243" r="3.5" fill="#7FE3CF"/>
-  <text x="104" y="247.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#A9BACB">building · OpenWrt 25.12 · LuCI</text>
+  <circle cx="91" cy="243" r="3.5" fill="#FFB3B3"/>
+  <text x="104" y="247.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#C6BACB">building · OpenWrt 25.12 · LuCI</text>
 
-  <text x="72" y="312" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.4" fill="#5E7085">github.com/hello-yunshu</text>
-  <text x="1208" y="312" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.4" fill="#5E7085">hey.run</text>
+  <text x="72" y="312" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.4" fill="#6E6377">github.com/hello-yunshu</text>
+  <text x="1208" y="312" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.4" fill="#6E6377">hey.run</text>
 </svg>
